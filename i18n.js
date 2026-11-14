@@ -250,6 +250,85 @@ hi:{
 }
 };
 
+/* ---------- v4 additions: route stage, quote form, good-to-know ---------- */
+Object.assign(T.en,{
+ "nav.route":"The route","cta.rates":"Request rates","j.view":"View itinerary","j.map":"See it on the 3D map",
+ "r.p":"Step through the 14 days, or press play and watch the route unfold.","r.play":"Play","r.pause":"Pause",
+ "n3":"03 — Destinations","n4":"04 — Request rates","n5":"05 — Good to know","d.hint":"Tap a region to see its places",
+ "q.h":"Request your rates.","q.p":"Answer four quick questions and we'll send a quote made for your dates. Nothing is booked until you confirm.",
+ "q1":"Which journey interests you?","q2":"When, and how many of you?","q3":"What level of comfort?","q4":"Who should we address the quote to?",
+ "q.flex":"My dates are flexible","q.children":"Children","q.notsure":"Not sure yet","q.next":"Continue","q.back":"Back",
+ "q.done.h":"One tap left.","q.done.p":"Your request is ready in {app}. Press send there and we'll reply with your rates.","q.edit":"Edit my request",
+ "loc.cur":"Quote currency","loc.note":"Itinerary details are shown in English for now. Your currency preference is sent with your request.",
+ "foot.credits":"Photo credits","g.rates":"How rates work","g.temples":"Visiting temples","g.trains":"Trains and safaris","g.route":"Changing the route","g.changes":"Changing a booking"
+});
+Object.assign(T.de,{
+ "nav.route":"Die Route","cta.rates":"Preise anfragen","j.view":"Reiseverlauf ansehen","j.map":"Auf der 3D-Karte ansehen",
+ "r.p":"Gehen Sie die 14 Tage einzeln durch oder drücken Sie auf Abspielen und sehen Sie der Route zu.","r.play":"Abspielen","r.pause":"Pause",
+ "n3":"03 — Reiseziele","n4":"04 — Preise anfragen","n5":"05 — Gut zu wissen","d.hint":"Region antippen, um die Orte zu sehen",
+ "q.h":"Fragen Sie Ihre Preise an.","q.p":"Beantworten Sie vier kurze Fragen, und wir senden Ihnen ein Angebot für Ihre Reisedaten. Gebucht wird erst nach Ihrer Bestätigung.",
+ "q1":"Welche Reise interessiert Sie?","q2":"Wann und mit wie vielen Personen?","q3":"Welcher Komfort soll es sein?","q4":"An wen dürfen wir das Angebot richten?",
+ "q.flex":"Meine Reisedaten sind flexibel","q.children":"Kinder","q.notsure":"Noch unsicher","q.next":"Weiter","q.back":"Zurück",
+ "q.done.h":"Nur noch ein Tipp.","q.done.p":"Ihre Anfrage steht in {app} bereit. Senden Sie sie dort ab, und wir antworten mit Ihren Preisen.","q.edit":"Anfrage bearbeiten",
+ "loc.cur":"Angebotswährung","loc.note":"Reisedetails werden vorerst auf Englisch angezeigt. Ihre Wunschwährung wird mit der Anfrage gesendet.",
+ "foot.credits":"Bildnachweise","g.rates":"So funktionieren die Preise","g.temples":"Tempelbesuche","g.trains":"Züge und Safaris","g.route":"Route ändern","g.changes":"Buchung ändern"
+});
+Object.assign(T.fr,{
+ "nav.route":"L'itinéraire","cta.rates":"Demander les tarifs","j.view":"Voir l'itinéraire","j.map":"Voir sur la carte 3D",
+ "r.p":"Parcourez les 14 jours un à un, ou lancez la lecture et regardez l'itinéraire se dérouler.","r.play":"Lecture","r.pause":"Pause",
+ "n3":"03 — Destinations","n4":"04 — Demander les tarifs","n5":"05 — Bon à savoir","d.hint":"Touchez une région pour voir ses lieux",
+ "q.h":"Demandez vos tarifs.","q.p":"Répondez à quatre questions rapides et nous vous envoyons un devis pour vos dates. Rien n'est réservé sans votre accord.",
+ "q1":"Quel voyage vous intéresse ?","q2":"Quand, et à combien ?","q3":"Quel niveau de confort ?","q4":"À quel nom adresser le devis ?",
+ "q.flex":"Mes dates sont flexibles","q.children":"Enfants","q.notsure":"Pas encore décidé","q.next":"Continuer","q.back":"Retour",
+ "q.done.h":"Plus qu'un geste.","q.done.p":"Votre demande est prête dans {app}. Envoyez-la et nous vous répondrons avec vos tarifs.","q.edit":"Modifier ma demande",
+ "loc.cur":"Devise du devis","loc.note":"Les détails de l'itinéraire restent en anglais pour l'instant. Votre devise préférée est envoyée avec votre demande.",
+ "foot.credits":"Crédits photo","g.rates":"Comment fonctionnent les tarifs","g.temples":"Visite des temples","g.trains":"Trains et safaris","g.route":"Modifier l'itinéraire","g.changes":"Modifier une réservation"
+});
+Object.assign(T.es,{
+ "nav.route":"La ruta","cta.rates":"Solicitar tarifas","j.view":"Ver itinerario","j.map":"Verlo en el mapa 3D",
+ "r.p":"Recorre los 14 días uno a uno, o pulsa reproducir y mira cómo avanza la ruta.","r.play":"Reproducir","r.pause":"Pausa",
+ "n3":"03 — Destinos","n4":"04 — Solicitar tarifas","n5":"05 — Información útil","d.hint":"Toca una región para ver sus lugares",
+ "q.h":"Solicita tus tarifas.","q.p":"Responde cuatro preguntas rápidas y te enviamos un presupuesto para tus fechas. No se reserva nada hasta que confirmes.",
+ "q1":"¿Qué viaje te interesa?","q2":"¿Cuándo y cuántos sois?","q3":"¿Qué nivel de confort?","q4":"¿A nombre de quién va el presupuesto?",
+ "q.flex":"Mis fechas son flexibles","q.children":"Niños","q.notsure":"Aún no lo sé","q.next":"Continuar","q.back":"Atrás",
+ "q.done.h":"Solo falta un toque.","q.done.p":"Tu solicitud está lista en {app}. Pulsa enviar allí y te responderemos con tus tarifas.","q.edit":"Editar mi solicitud",
+ "loc.cur":"Moneda del presupuesto","loc.note":"Por ahora, los detalles del itinerario se muestran en inglés. Tu moneda preferida se envía con la solicitud.",
+ "foot.credits":"Créditos de las fotos","g.rates":"Cómo funcionan las tarifas","g.temples":"Visitar templos","g.trains":"Trenes y safaris","g.route":"Cambiar la ruta","g.changes":"Cambiar una reserva"
+});
+Object.assign(T.ru,{
+ "nav.route":"Маршрут","cta.rates":"Запросить цены","j.view":"Смотреть программу","j.map":"Показать на 3D-карте",
+ "r.p":"Листайте 14 дней по одному или нажмите «Пуск» и наблюдайте, как разворачивается маршрут.","r.play":"Пуск","r.pause":"Пауза",
+ "n3":"03 — Направления","n4":"04 — Запросить цены","n5":"05 — Полезно знать","d.hint":"Нажмите на регион, чтобы увидеть места",
+ "q.h":"Запросите цены.","q.p":"Ответьте на четыре коротких вопроса, и мы пришлём предложение на ваши даты. Ничего не бронируется без вашего подтверждения.",
+ "q1":"Какой тур вас интересует?","q2":"Когда и сколько вас?","q3":"Какой уровень комфорта?","q4":"На чьё имя подготовить предложение?",
+ "q.flex":"Даты гибкие","q.children":"Дети","q.notsure":"Пока не знаю","q.next":"Далее","q.back":"Назад",
+ "q.done.h":"Остался один шаг.","q.done.p":"Ваш запрос готов в {app}. Отправьте его, и мы ответим с ценами.","q.edit":"Изменить запрос",
+ "loc.cur":"Валюта предложения","loc.note":"Подробности маршрута пока на английском. Выбранная валюта отправляется вместе с запросом.",
+ "foot.credits":"Авторы фотографий","g.rates":"Как формируются цены","g.temples":"Посещение храмов","g.trains":"Поезда и сафари","g.route":"Изменение маршрута","g.changes":"Изменение брони"
+});
+Object.assign(T.zh,{
+ "nav.route":"路线","cta.rates":"索取报价","j.view":"查看行程","j.map":"在3D地图上查看",
+ "r.p":"逐日浏览这14天，或按下播放，观看路线徐徐展开。","r.play":"播放","r.pause":"暂停",
+ "n3":"03 — 目的地","n4":"04 — 索取报价","n5":"05 — 须知","d.hint":"点击区域查看景点",
+ "q.h":"索取您的报价。","q.p":"回答四个简单问题，我们将按您的日期发送专属报价。您确认前不会预订任何内容。",
+ "q1":"您对哪条行程感兴趣？","q2":"何时出行，几位同行？","q3":"希望怎样的舒适度？","q4":"报价应写给哪位？",
+ "q.flex":"我的日期灵活","q.children":"儿童","q.notsure":"暂未确定","q.next":"继续","q.back":"返回",
+ "q.done.h":"只差一步。","q.done.p":"您的请求已在{app}中准备好。在那里点击发送，我们会回复您的报价。","q.edit":"修改我的请求",
+ "loc.cur":"报价货币","loc.note":"行程详情暂以英文显示。您选择的货币会随请求一并发送。",
+ "foot.credits":"图片来源","g.rates":"报价说明","g.temples":"参观寺庙","g.trains":"火车与野生动物之旅","g.route":"调整路线","g.changes":"更改预订"
+});
+Object.assign(T.hi,{
+ "nav.route":"रूट","cta.rates":"दरें माँगें","j.view":"यात्रा-क्रम देखें","j.map":"3D नक्शे पर देखें",
+ "r.p":"14 दिन एक-एक करके देखें, या प्ले दबाकर रूट को खुलते हुए देखें।","r.play":"प्ले","r.pause":"रोकें",
+ "n3":"03 — गंतव्य","n4":"04 — दरें माँगें","n5":"05 — जानने योग्य","d.hint":"स्थान देखने के लिए क्षेत्र पर टैप करें",
+ "q.h":"अपनी दरें माँगें।","q.p":"चार छोटे सवालों के जवाब दें और हम आपकी तारीखों के लिए कोटेशन भेजेंगे। आपकी पुष्टि के बिना कुछ बुक नहीं होता।",
+ "q1":"आपको कौन-सी यात्रा पसंद है?","q2":"कब, और कितने लोग?","q3":"किस स्तर की सुविधा चाहिए?","q4":"कोटेशन किसके नाम भेजें?",
+ "q.flex":"मेरी तारीखें लचीली हैं","q.children":"बच्चे","q.notsure":"अभी तय नहीं","q.next":"आगे बढ़ें","q.back":"पीछे",
+ "q.done.h":"बस एक टैप बाकी।","q.done.p":"आपका अनुरोध {app} में तैयार है। वहाँ भेजें दबाएँ और हम आपकी दरों के साथ जवाब देंगे।","q.edit":"अनुरोध बदलें",
+ "loc.cur":"कोटेशन की मुद्रा","loc.note":"यात्रा का विवरण अभी अंग्रेज़ी में है। आपकी पसंदीदा मुद्रा अनुरोध के साथ भेजी जाती है।",
+ "foot.credits":"फ़ोटो क्रेडिट","g.rates":"दरें कैसे तय होती हैं","g.temples":"मंदिर दर्शन","g.trains":"ट्रेन और सफ़ारी","g.route":"रूट में बदलाव","g.changes":"बुकिंग में बदलाव"
+});
+
 /* ---------- detection ---------- */
 function detect(){
   const langs=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"]).map(l=>String(l));

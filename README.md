@@ -1,32 +1,31 @@
-# DS Ceylon Adventures — website design preview
+# DS Ceylon Adventures — website design preview (v4)
 
-A design prototype for DS Ceylon Adventures' private round tours of Sri Lanka. It's a static site with no build step, so open `index.html` or host the folder as-is.
+A static design prototype for DS Ceylon Adventures' private round tours of Sri Lanka. There's no build step: open `index.html`, or host the folder as-is (for example on GitHub Pages).
 
-## What's inside
+## How the page flows
+
+1. **Hero:** one headline and two actions, "Request rates" and "Explore journeys".
+2. **Journeys:** a 3D carousel of the five tours. Swipe, use the arrows, or tap a side card. "View itinerary" opens the day-by-day panel.
+3. **The route:** the 14-day Grand Round on a 3D satellite map in one fixed-height stage. Step through the days with the chips or arrows, or press Play to tour the route automatically.
+4. **Destinations:** six region cards that tilt as you move over them and flip to show their places.
+5. **Request rates:** a four-step form covering journey, dates and group, comfort level, and name. It opens WhatsApp or email with the request filled in.
+6. **Good to know:** cancellation policy (with a slider), how rates work, and travel FAQs.
+
+## Prices
+
+The site shows no prices. Visitors request rates through the form, and the agency replies with a quote. The visitor's chosen currency and language are included in the request.
+
+## Files
 
 | File | Purpose |
 |---|---|
-| `index.html` | The whole site: layout, styles and behaviour |
-| `i18n.js` | Translations (EN, DE, FR, ES, RU, ZH, HI) and currency conversion |
-| `vendor/` | MapLibre GL 4.7.1, the 3D map library, stored locally (identical to the official npm release) |
+| `index.html` | Layout, styles and behaviour |
+| `i18n.js` | Interface translations (EN, DE, FR, ES, RU, ZH, HI), plus language and currency detection |
+| `vendor/` | MapLibre GL 4.7.1, stored locally and identical to the official release |
 | `img/` | Photography, plus `photo-credits.json` |
-
-## Language and currency
-
-- On first visit the site picks a language from the browser's language list. It picks a currency from the browser's region, or from the time zone if no region is set.
-- Visitors can change both from the globe button in the header. Their choice is remembered on that device.
-- **Currency rates are sample values for the preview.** Bookings are always quoted in US dollars, and converted prices are shown with "≈". To use live rates, fill in `loadLiveRates()` in `i18n.js` with a call to an exchange-rate API.
-- Only the interface is translated. Itinerary descriptions stay in English until professional translations are added.
 
 ## Credits and terms
 
-- Photos marked in the footer are from Wikimedia Commons under their stated Creative Commons licences. Keep the credit line if you reuse them. All other photos were supplied by DS Ceylon Adventures.
-- Map imagery: Esri World Imagery. Elevation: Mapzen Terrain Tiles on AWS. For a production site, use a map provider account (for example MapTiler or ArcGIS) so usage stays within their terms.
+- Wikimedia Commons photos are credited in the footer under "Photo credits". Keep that credit line. All other photos were supplied by DS Ceylon Adventures.
+- Map imagery: Esri World Imagery. Elevation: Mapzen Terrain Tiles on AWS. A production site should use a map provider account (MapTiler or ArcGIS).
 - Fonts: Geist and Geist Mono, from Google Fonts.
-
-## Hosting on GitHub Pages
-
-1. Create a new public repository on github.com.
-2. Upload the contents of this folder (not the folder itself) to the repository root.
-3. Go to **Settings → Pages**, set **Source: Deploy from a branch**, choose `main` and `/ (root)`, then save.
-4. After a minute or two the site is live at `https://<your-username>.github.io/<repository-name>/`.
